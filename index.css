@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.app {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.counter button {
+  padding: 8px 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
